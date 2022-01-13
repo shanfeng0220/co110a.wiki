@@ -1,1 +1,2 @@
-Welcome to the co110a wiki!
+我不是原創
+我把很多人的作業看過自己試著畫畫看
