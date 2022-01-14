@@ -2,7 +2,7 @@ NOT~DMUX
 ![](https://cdn.discordapp.com/attachments/760101277572399114/931343548266213376/20220114_082625.jpg)
 
 
-NOT
+### NOT
 ``` * Not gate:
  * out = not in
  */
@@ -16,7 +16,7 @@ CHIP Not {
     Nand(a=in, b=in, out=out);
 }```
 
-AND
+### AND
 ```/**
  * And gate: 
  * out = 1 if (a == 1 and b == 1)
@@ -31,7 +31,7 @@ CHIP And {
     // Put your code here:
 }```
 
-OR
+### OR
 ```/**
  * Or gate:
  * out = 1 if (a == 1 or b == 1)
@@ -45,7 +45,7 @@ CHIP Or {
     PARTS:
     // Put your code here:
 }```
-XOR
+### XOR
 
 ```/**
  * Exclusive-or gate:
@@ -60,7 +60,7 @@ CHIP Xor {
     // Put your code here:
 }```
 
-MUX
+### MUX
 ```/** 
  * Multiplexor:
  * out = a if sel == 0
@@ -75,7 +75,7 @@ CHIP Mux {
     // Put your code here:
 }```
 
-DMUX
+### DMUX
 ```/**
  * Demultiplexor:
  * {a, b} = {in, 0} if sel == 0
