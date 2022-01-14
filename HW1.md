@@ -30,6 +30,7 @@ CHIP And {
     PARTS:
     // Put your code here:
 }```
+
 OR
 ```/**
  * Or gate:
@@ -43,4 +44,4 @@ CHIP Or {
 
     PARTS:
     // Put your code here:
-}
+}```
