@@ -14,10 +14,10 @@ CHIP Not {
     PARTS:
     // Put your code here:
     Nand(a=in, b=in, out=out);
-}
+}```
 
-
-```/**AND
+AND
+```/**
  * And gate: 
  * out = 1 if (a == 1 and b == 1)
  *       0 otherwise
