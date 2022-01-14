@@ -1,6 +1,6 @@
 ![](https://cdn.discordapp.com/attachments/760101277572399114/931403001829158962/20220114_122245.jpg)
 
-bit```
+### bit```
  * 1-bit register:
  * If load[t] == 1 then out[t+1] = in[t]
  *                 else out does not change (out[t+1] = out[t])
@@ -16,7 +16,7 @@ CHIP Bit {
     DFF(in=muxout, out=dffout, out=out);
 }```
 
-Register
+### Register
 ```/**
  * 16-bit register:
  * If load[t] == 1 then out[t+1] = in[t]
@@ -30,7 +30,7 @@ CHIP Register {
     PARTS:
     // Put your code here:
 }```
-* RAM8
+### RAM8
 ```/**
  * Memory of 8 registers, each 16 bit-wide. Out holds the value
  * stored at the memory location specified by address. If load==1, then 
